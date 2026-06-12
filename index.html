@@ -3,98 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UNIVERSITY REGISTRATION FORM</title>   
-<h1> KABARAK UNIVERSITY REGISTRATION FORM</h1>
-<P>PLEASE FILL IN THE FORM BELOW TO REGISTER</P>
+    <title>Company Registration / Service Request Form</title>
 </head>
 <body>
-    <h1>PERSONAL INFORMATION</h1>
 
-<form action= "#" method="post">
-    first name: <input type="text" name="firstname"/>
-    last name: <input type="text" name="lastname"/>
-    email: <input type="email" name="email"/>
-    phone number: <input type="tel" name="phone number"/>
-  <p> parent/guardian's name: <input type="text" name=" parent/guardian's name"/></p>
- <p> parent/guardian's phone number: <input type="tel" name="parent/guardian's phone number"/></p>
-    date of birth: <input type="date" name="date of birth"/>
-     address: <input type="text" name="address"/>
+    <h1>Company Registration / Service request Form</h1>
 
-<h2>SELECT YOUR GENDER</h2>
-    <input type="radio" id="Male" name="gender" value="Male"/>
-    <label for="Male">MALE</label><br>
-    <input type="radio" id="Female" name="gender" value="Female"/>
-    <label for="Female">FEMALE</label><br>
-    <input type="radio" id="Other" name="gender"value="Other"/>
-    <label for="Other">OTHER</label><br>
+    <form action="#" method="post">
+        
+        <!-- SECTION 1: Personal Information-->
+        <fieldset>
+        <legend>Personal Information</legend>
 
-    <h3>SELECT YOUR COURSE</h3>
-    <select name="course" id="course">
-        <option value="">--Select Course--</option>
-        <option value="COMPUTER SCIENCE">COMPUTER SCIENCE</option>
-        <option value="INFORMATION TECHNOLOGY">INFORMATION TECHNOLOGY</option>
-        <option value="LAW">LAW</option>
-        <option value="HUMAN NUTRITION AND DIATETICS">HUMAN NUTRITION AND DIATETICS</option>
-        <option value="ECONOMICS SPECIALIZATION">ECONOMICS SPECIALIZATION</option>
-        <option value="MUSIC AND MEDIA">MUSIC AND MEDIA</option>
-        <option value="ARTS AND SCIENCE">ARTS AND SCIENCE</option>
-        <option value="NURSING">NURING</option>
-        <option value=" CHAPLAINCYTHEOLOGY">CHAPLAINCY THEOLOGY</option>
-        <option value="ACTUARIAL SCIENCE">ACTUARIAL SCIENCE</option>
+        <label for="full-name">Full Name:</label><br>
+        <input 
+            type="text" 
+            id="full-name" 
+            name="full_name" 
+            placeholder="e.g. John Doe"
+            minlength="3" 
+            maxlength="60"
+            pattern="[A-Za-z\s]+"
+            title="Name should only contain letters and spaces"
+            required>
+        <br><br>
+
+        <label for="email">Email  Address:</label><br>
+        <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="e.g. john@example.com"
+              maxlength="100" 
+              required>
+              <br><br>
+
+        <label for="phone">Phone  Number:</label><br>
+        <input 
+            type="tel" 
+            id="phone" 
+            name="phone" 
+            placeholder="e.g. 0712345678"
+            pattern="07[0-9]{8}|\+2547[0-9]{8}" 
+            title="Enter phone number in the format 07XXXXXXXX or +2547XXXXXXXX"
+            required>
+            
+        </fieldset>
+
+        <!--SECTION 2: Company Information -->
+        <fieldset>
+
+    <legend>Company Information</legend>
+        
+    <label for="company-name">Company Name:</label><br>
+    <input 
+         type="text" 
+         id="company-name" 
+         name="company_name"
+         placeholder="e.g. Gene Corparation" 
+         minlength="2" 
+         maxlength="100"
+         required>
+         <br><br>
+
+    <label for="company-website">Company Website:</label><br>
+    <input 
+         type="url" 
+         id="company-website" 
+         name="company_website"
+         placeholder="e.g. https://www.example.com"
+         pattern="https?:\/\/.+"
+         title="URL must start with http:// or https://" 
+         required 
+         >
+         <br><br>
+
+    <label for="company-size">Company  Size</label><br>
+
+    <select id="company-size" name="company_size" required>
+        <option value="" disabled selected>Select Company size</option>
+        <option value="1-10">1-10 employees</option>
+        <option value="11-50">11-50 employees</option>
+        <option value="51-200">51-200 employees</option>
+        <option value="201-500">201-500 employees</option>
+        <option value="501-1000">501-1000 employees</option>
+        <option value="1000+">1000+ employees</option>
     </select>
+    
+    <label for="industry">Industry:</label>
+    <input type="text" id="industry" name="industry"><br>
 
-    <h3>Select your Country</h3>
-    <select name="country">
-        <option value="">--Select Country--</option>
-        <option value="Kenya">Kenya</option>
-        <option value="France">France</option>
-        <option value="Spain">Spain</option>
-        <option value="Rwanda">Rwanda</option>
-        <option value="Portugal">Portugal</option>
-        <option value="Uganda">Uganda</option>
-        <option value="Tanzania">Tanzania</option>
-        <option value="Ethiopia">Ethiopia</option>
-        <option value="Somalia">Somalia</option>
+    </fieldset>
 
-    </select>
+    <fieldset>
+        <legend>Service Request</legend>
 <fieldset>
-<h4><b>Select language spoken</b></h4>
-    <select name="language" multiple>
-        <option value="English">English</option>
-        <option value="Swahili">Swahili</option>
-        <option value="French">French</option>
-        <option value="Spanish">Spanish</option>
-        <option value="German">German</option>
-        <option value="Chinese">Chinese</option>
-        <option value="Arabic">Arabic</option>
-        <option value="Hindi">Hindi</option>
-        <option value="Turkish">Turkish</option>
-    </select>
-</fieldset>
-    <h3>Select Co-curricular Activities</h3>
-    <input type="checkbox" id="Sports" name="activities" value="Sports"/>
-    <label for="Sports" >Sports</label><br>
-    <input type="checkbox" id="Music" name="activities" value="Music"/>
-    <label for="Music" >Music</label><br>
-    <input type="checkbox" id="Theater" name="activities" value="Theater"/>
-    <label for="Theater" >Theater</label><br>
-    <input type="checkbox" id="Debate" name="activities" value="Debate"/>
-    <label for="Debate" >Debate</label><br>
-    <input type="checkbox" id="Leadership" name="activities" value="Leadership"/>
-    <label for="Leadership" >Leadership</label><br>
 
-    <h4><b>Text area</b></h4>
-    <textarea name="comments" rows="7" cols="50" placeholder="Enter your comments here..."></textarea><br>
+    <legend>Service  Type</legend>
 
-    <label >
-        <input type="checkbox" name="terms" value="agree"/>
-        I confirm that the information provided is correct.
-</label>
+    <input type="radio" id="web-development" name="service_type" value="web_development" required>
+    <label for="web-development">Web Development</label><br>
 
-<br>
-<p>Student's signature: <input type="text" name="signature"/><br></p>
-<p>Date: <input type="date" name="date"/><br></p>
+    <input type="radio" id="software-development" name="service_type" value="software_development">
+    <label for="software-development">Software Development</label><br>
 
-</form>
+     <input type="radio" id="it-support" name="service_type" value="it_support">
+    <label for="it-support">IT Support</label><br>
+
+     <input type="radio" id="entertainment" name="service_type" value="entertainment">
+    <label for="entertainment">Entertainment</label><br>
+
+    Preferred  Contact Method:
+
+    <input type="checkbox" id="contact-email" name="contact_method" value="email">
+    <label for="contact-email">Email</label>
+
+    <input type="checkbox" id="telephone" name="contact_method" value="telephone">
+    <label for="telephone">Telephone</label><br>
+
+    Appointment Schedule:
+
+    <input type="date" id="date" name="appointment_date" min="2026-01-01" max="2030-12-31" required>
+
+    <input type="time" id="time" name="appointment_time" value="time"><br>
+    
+    <label for="budget">Budget Range</label>
+    <input type="range" id="budget" name="budget" min="1000" max="100000">
+
+    </fieldset>
+
+    </fieldset>
+
+    <fieldset>
+
+    <legend>Message and Agreement</legend>
+
+        <label for="additional-info">Additional Information</label><br>
+
+        <textarea id="additional-info" name="additional_info" placeholder="Tell us more about your project goals, timelines, or specific requirements..." rows="5"></textarea><br>
+        
+    <input type="checkbox" id="terms" name="terms_agreement" value="accepted" required>
+    <label for="terms">I agree to the Terms and Conditions and Privacy Policy</label><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </fieldset>
+          
+    </form>
 </body>
 </html>
